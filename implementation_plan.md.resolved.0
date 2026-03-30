@@ -1,0 +1,45 @@
+# Project Goal
+
+Build a modern, responsive landing page for "BNC GLOBAL" that uses a clean, corporate, and minimal light-mode design with a specific blue and white color theme. The page will include a header, hero section with search/filter, a detailed services grid with 16 cards (10 active + 6 upcoming), an enquiry form with validation, and a footer.
+
+## User Review Required
+
+> [!IMPORTANT]
+> The requirements mention using attached screenshots as visual reference, but I do not have access to any attachments in this text-based interface. I will design the components (cards, sections, forms) based on standard modern SaaS/corporate aesthetics (soft shadows, rounded corners, modern sans-serif typography like 'Inter') adhering strictly to your color guidelines. Please let me know if you are okay with me proceeding without the screenshots.
+
+## Proposed Changes
+
+We will build the landing page using vanilla HTML, CSS, and JavaScript, located in the workspace directory.
+
+### HTML Structure Structure
+#### [NEW] [index.html](file:///c:/Users/Shubham/.gemini/antigravity/brain/a101ca16-04b0-4a9b-a133-a875a23d9274/index.html)
+- Main document containing the semantic HTML layout.
+- Sections: `<header>`, `<main>` (Hero, Services, Contact Form), and `<footer>`.
+- Will use Google Fonts (Inter or Roboto) and basic icons (e.g., FontAwesome or SVG strings).
+
+### Styling
+#### [NEW] [styles.css](file:///c:/Users/Shubham/.gemini/antigravity/brain/a101ca16-04b0-4a9b-a133-a875a23d9274/styles.css)
+- Implement CSS Variables for colors (`#1E3A8A`, `#E6F0FF`, `#FFFFFF`).
+- Define base typography, resets, and layout utility classes.
+- Implement responsive grid layouts for the 16 service cards.
+- Add hover effects, soft shadows (`box-shadow`), and smooth transitions.
+
+### Logic
+#### [NEW] [script.js](file:///c:/Users/Shubham/.gemini/antigravity/brain/a101ca16-04b0-4a9b-a133-a875a23d9274/script.js)
+- Implement form validation logic (checking empty fields, validating email format).
+- Add interactivity if needed (like smooth scrolling to sections, mobile menu toggle, visual active states on filter buttons).
+
+## Open Questions
+
+> [!QUESTION]
+> 1. Should the "Filter buttons" and "Search bar" visually filter the service cards on the page using JavaScript, or just be placeholder UI?
+> 2. Are you comfortable with me using placeholder illustrations/icons (e.g. from an icon library) for the service cards since I can't see the attached screenshots?
+
+## Verification Plan
+
+### Automated Tests
+- Validate CSS for responsiveness on mobile, tablet, and desktop breakpoints.
+
+### Manual Verification
+- We will visually inspect the layout, buttons, fonts, and ensure there are no overflowing elements or broken grids.
+- We will test the form validation logic.

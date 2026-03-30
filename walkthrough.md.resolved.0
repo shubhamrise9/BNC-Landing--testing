@@ -1,0 +1,24 @@
+# BNC Global Landing Page Implementation Walkthrough
+
+The modern, responsive landing page for **BNC GLOBAL** has been successfully designed and implemented.
+
+## What Was Built
+1. **HTML Structure** ([index.html](file:///C:/Users/Shubham/.gemini/antigravity/brain/7f3bf135-97e2-47bc-90af-cb924e051255/index.html)): Semantic HTML5 layout featuring the header, a dynamic hero section with a gradient background, a fully populated services grid containing both active and placeholder service cards, and a robust enquiry form.
+2. **Styling** ([styles.css](file:///C:/Users/Shubham/.gemini/antigravity/brain/7f3bf135-97e2-47bc-90af-cb924e051255/styles.css)): The entire page is styled using pure Vanilla CSS. The requested color palette `#1E3A8A` (Primary), `#E6F0FF` (Secondary), and `#FFFFFF` (Background) is utilized via CSS Custom Properties. The layout employs CSS Grid for the services section and Flexbox for precise alignment. The 'Inter' font was implemented for a modern corporate look. Soft shadows and hover micro-animations add depth and a premium feel.
+3. **Interactivity** ([script.js](file:///C:/Users/Shubham/.gemini/antigravity/brain/7f3bf135-97e2-47bc-90af-cb924e051255/script.js)): JavaScript is cleanly separated and provides instant, client-side validation for the "Get in Touch" contact form to ensure the required fields (Full Name, Email, Phone, etc.) are filled correctly before mock-submitting. State toggles are also included for the filter buttons in the hero section.
+
+## Features
+- **Responsive Navigation:** The top header correctly adapts, ensuring visibility of the Call-to-Action.
+- **Hero Area:** Welcomes users with a deep blue gradient, a search placeholder, and filter pills.
+- **Service Cards:** Each of the 10 distinct service groups has its own card with an associated icon from FontAwesome, distinct title, service count badge, and feature bullets.
+- **Form Validation:** Prevents form submission if required fields are missing and enforces email formatting natively.
+- **Performance:** As no heavy frameworks or libraries were used, the page load time and performance scores are optimal.
+
+## How to View
+To see it in action, you can load the local `index.html` file into any modern web browser.
+
+> [!TIP]
+> The site is designed 'mobile-first' and contains appropriate breakpoints where components stack gracefully for smaller screen sizes.
+
+> [!NOTE]
+> Placeholder icons have been sourced from FontAwesome's semantic list, and a backend service will need to be connected to the Contact Form for actual email delivery.

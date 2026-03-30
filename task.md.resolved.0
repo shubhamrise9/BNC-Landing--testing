@@ -1,0 +1,11 @@
+- `[/]` Initialize HTML, CSS, and JS files
+- `[ ]` Define CSS variables for color theme (Primary: #1E3A8A, Secondary: #E6F0FF, Background: #FFFFFF) and Typography (Inter)
+- `[ ]` Implement Header (Logo, Navigation: Home | India | Saudi Arabia | Global, Login Button)
+- `[ ]` Implement Hero Section (Search bar, Filter buttons: High Demand Service, Hot Selling, Specialized)
+- `[ ]` Implement Services Section Grid Layout
+  - `[ ]` Add 10 specific service categories
+  - `[ ]` Add 6 placeholder cards for upcoming services
+- `[ ]` Implement Enquiry Form Section with validation
+- `[ ]` Implement Footer
+- `[ ]` Finalize responsive design and hover effects
+- `[ ]` Add JS validation and basic filter button active states

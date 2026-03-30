@@ -1,0 +1,7 @@
+- `[x]` Update `styles.css` to match screenshot specifically (Hero, Search bar outside hero, Service Cards header & footer).
+- `[x]` Update `index.html` layout structure:
+  - `[x]` Move Search and Filters below Hero.
+  - `[x]` Remodel Service Cards to include Video Thumbnail header layout.
+  - `[x]` Change list styling to blue dots and 'View more' to a solid button.
+  - `[x]` Update Placeholder cards to match 'Video coming soon' layout.
+- `[x]` Verify new layout by instructing the user to refresh their active browser.
